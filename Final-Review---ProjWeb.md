@@ -6,13 +6,13 @@ Il me tient à cœur de détailler cette évaluation, même si vous avez réguli
 
 Pour moi il y a eu trois phases :
 
-Début du projet :
+## Début du projet :
 +	Votre équipe a de l’énergie, c’est peu dire 😉.
 +	La répartition des tâches en début de projet a été bon.
 +	Vous avez avancé vite et avec motivation.
 +	Le contact avec le Scrum Master était bon.
 
-Milieu du projet :
+## Milieu du projet
 Personnellement, je suis parti confiant dans le projet avec vous, mais dès la fin du premier sprint j’ai observé :
 -	Une tendance à vouloir « expédier » la démonstration lors de la review. Je vais vous demander un effort considérable à ce niveau.
 -	Préparation absente. IceScrum pas à jour. Environnement pas prêt pour la démonstration.
@@ -21,7 +21,7 @@ Personnellement, je suis parti confiant dans le projet avec vous, mais dès la f
 -	Nombreux soucis de communication avec le Scrum Master tout comme un manque de coordination au sein de votre équipe.
 -	Répartition des tâches entre vous déséquilibrée.
 
-Fin du projet :
+## Fin du projet
 Et là, je tiens à vous féliciter car vous avez eu l’attitude que l’on attend d’une équipe de dév qui passe par une phase de tension et de problème.
 
 Je retire donc les enseignements suivants avec cette petite collaboration que nous avons eue :
