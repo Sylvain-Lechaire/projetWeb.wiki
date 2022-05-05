@@ -48,6 +48,7 @@ Je retire donc les enseignements suivants avec cette petite collaboration que no
   * Peine à se mettre au travail lors des sessions en classe. Je vous aiderai à vous lancer dans le dév.
   * Aucune communication entre deux sessions, je vous relancerai si des réponses attendues ne viennent pas.
 
-La qualité du code n’a pas été « notée », cependant vous recevrez dès demain le détail des points à améliorer ainsi que les critères à respecter. Car dans ProjetWebBdd la qualité du code sera prise en compte dans l’évaluation finale.
+## Qualité du code et de la documentation
+La qualité du code tout comme celle la documentation n’a pas été « notée », cependant vous recevrez dès demain le détail des points à améliorer ainsi que les critères à respecter. Car dans ProjetWebBdd la qualité du code sera prise en compte dans l’évaluation finale.
 
 A discuter de vive voix dès demain.
