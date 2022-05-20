@@ -1,3 +1,5 @@
+[source](https://tainix.fr/article-technique/Bonnes-pratiques-PHP-1-un-code-propre-qui-respecte-les-standards)
+
 ## Writing variables, functions, constants and classes
 The names of variables , functions and attributes are written in camelCase.
 ```php
@@ -14,12 +16,16 @@ $user = [
 ];
 ```
 ---
-## Mots-clés
-Les mots-clés true, false et null doivent toujours êtres écrits en minuscule.
+## Keywords
+The keywords true , false and null must always be written in lowercase.
+´´´php
+
+
+```
 
 ---
-## Accolades et espaces
-Les accolades en PHP sont à la suite, précédée d’un espace, pour un if, switch, while, foreach, match, etc. et sont obligatoires.
+## Braces and spaces
+Braces in PHP are following, preceded by a space, for an if, switch, while, foreach, etc. and are mandatory.
 ```php
 function calculSommeNombresPairs($maximum)
 {
@@ -33,7 +39,7 @@ function calculSommeNombresPairs($maximum)
     return $somme;
 }
 ```
-On ne met pas d’espace entre le nom d’une fonction et l’appel de ses paramètres. Même chose à la création d’un objet. Seul echo fait exception.
+There is no space between the name of a function and the call to its parameters. Same thing when creating an object. Only echo is an exception.
 ```php
 $sum = calculSumPairNumbers(200);
 echo $sum;
@@ -42,15 +48,12 @@ $hero = new Hero('Actarus');
 echo $hero->getName();
 ```
 ---
-## Nommage explicite
-Les noms des variables et des fonctions doivent être le plus explicites possibles.
+## Explicit naming
+The names of variables, functions, methods and classes must be as explicit as possible.
 ```php
-// Evitez absolument les abbréviations, qui laissent place à l'interprétation
-// Pas bon :
+// Absolutely avoid abbreviations, which leave room for interpretation.
+// Not good :
 $numUser;
-// Bon :
+// good :
 $mobilePhoneNumberUser;
 ```
-
-
-[source](https://tainix.fr/article-technique/Bonnes-pratiques-PHP-1-un-code-propre-qui-respecte-les-standards)
