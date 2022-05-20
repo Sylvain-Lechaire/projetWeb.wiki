@@ -13,9 +13,11 @@ $user = [
    'active' => 1
 ];
 ```
+---
 ## Mots-clés
 Les mots-clés true, false et null doivent toujours êtres écrits en minuscule.
 
+---
 ## Accolades et espaces
 Les accolades en PHP sont à la suite, précédée d’un espace, pour un if, switch, while, foreach, match, etc. et sont obligatoires.
 ```php
@@ -39,6 +41,7 @@ echo $sum;
 $hero = new Hero('Actarus');
 echo $hero->getName();
 ```
+---
 ## Nommage explicite
 Les noms des variables et des fonctions doivent être le plus explicites possibles.
 ```php
