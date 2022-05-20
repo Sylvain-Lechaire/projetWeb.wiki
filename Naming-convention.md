@@ -18,10 +18,12 @@ $user = [
 ---
 ## Keywords
 The keywords true , false and null must always be written in lowercase.
-´´´php
-
-
-```
+```php
+// Not good :
+while (TRUE){...}
+// good :
+while (true){...}
+````
 
 ---
 ## Braces and spaces
@@ -50,7 +52,8 @@ echo $hero->getName();
 ---
 ## Explicit naming
 The names of variables, functions, methods and classes must be as explicit as possible.
-```php
+
+´´´php
 // Absolutely avoid abbreviations, which leave room for interpretation.
 // Not good :
 $numUser;
