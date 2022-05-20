@@ -51,9 +51,9 @@ echo $hero->getName();
 ```
 ---
 ## Explicit naming
-The names of variables, functions, methods and classes must be as explicit as possible.
+The names of variables, functions, must be as explicit as possible.
 
-´´´php
+```php
 // Absolutely avoid abbreviations, which leave room for interpretation.
 // Not good :
 $numUser;
