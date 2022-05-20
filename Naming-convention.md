@@ -53,3 +53,4 @@ $mobilePhoneNumberUser;
 ```
 
 
+[source](https://tainix.fr/article-technique/Bonnes-pratiques-PHP-1-un-code-propre-qui-respecte-les-standards)
