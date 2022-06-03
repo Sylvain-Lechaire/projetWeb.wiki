@@ -60,3 +60,16 @@ $numUser;
 // good :
 $mobilePhoneNumberUser;
 ```
+
+## Folder 
+
+The first letter of a folder is written with a capital letter\
+![folderEx](https://user-images.githubusercontent.com/79831394/171819214-879b121c-0d04-43c8-b38f-384369ca17a8.png)
+
+## File
+The files are written in camelcase\
+![fileEx](https://user-images.githubusercontent.com/79831394/171819178-eb059e0c-ed1b-4df3-b9c8-538da3762524.png)
+
+
+
+
