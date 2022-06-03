@@ -23,5 +23,5 @@ generate\
 
 Open Doxywizard
 Then click on file > open \
-Open the file \
+Open the file [configDoxyGen](https://github.com/Sylvain-Lechaire/projetWeb/blob/main/configDoxyGen)\
 When file open click on run then Run doxygen
