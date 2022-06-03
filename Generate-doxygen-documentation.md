@@ -20,3 +20,8 @@ generate
 `doxygen configDoxyGen`
 
 ## With Doxywizard
+
+Open Doxywizard
+Then click on file > open 
+Open the file 
+When file open click on run then Run doxygen
