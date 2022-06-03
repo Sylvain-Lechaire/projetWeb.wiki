@@ -10,18 +10,18 @@ https://www.doxygen.nl/files/doxygen-1.9.4-setup.exe
 
 ## With command line 
 
-Clone if not already done
+Clone if not already done\
 `git clone https://github.com/Sylvain-Lechaire/projetWeb.git`
 
-Get in the repertory
+Get in the repertory\
 `cd projetWeb/`
 
-generate
+generate\
 `doxygen configDoxyGen`
 
 ## With Doxywizard
 
 Open Doxywizard
-Then click on file > open 
-Open the file 
+Then click on file > open \
+Open the file \
 When file open click on run then Run doxygen
